@@ -2,6 +2,8 @@
 
 Production-oriented FastAPI template built for real project starts, not just demos.
 
+**Status:** template, tagged v1.0.7, last commit 2026-05-30; CI on GitHub Actions; not deployed (Docker Compose, Kubernetes and Helm examples only).
+
 ## Thai Docs
 
 Thai onboarding and reference docs are available here:
